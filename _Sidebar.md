@@ -1,14 +1,9 @@
-<details>
-  <summary>toggle</summary>
-  <pre>📦src
-┣ 📂components
-┃ ┣ 📜index.js
-┃ ┗ 📜TopBar.js
-┣ 📂pages
-┃ ┣ 📜Home.js
-┃ ┣ 📜Hotkey.js
-┃ ┗ 📜index.js
-┣ 📜App.css
-┣ 📜App.js
-┗ 📜index.js</pre>
-</details>
+- a
+  - a.a
+  - a.b
+  - a.c
+    -a.c.a
+- b
+  - b.a
+    - b.a.a
+    - b.a.b
